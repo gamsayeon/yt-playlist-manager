@@ -170,7 +170,8 @@ docs: README 설치 가이드 업데이트
 
 ## 코드 컨벤션
 
-Wiki 참고 → [Code Convention](../../wiki/Code-Convention)
+~~Wiki 참고 → [Code Convention](../../wiki/Code-Convention)~~
+> **Note:** Private → Public 전환 과정에서 Wiki 문서가 유실된 것으로 추정됨.
 
 ---
 
